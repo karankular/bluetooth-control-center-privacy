@@ -15,7 +15,7 @@ The app has no account, no ads and no analytics of its own. Its developer receiv
 Device names and battery levels are read from Android when they're shown. The app doesn't store them.
 
 ## What is stored on your phone
-- Your chosen theme and widget row height, and whether you declined the offer to add the widget.
+- Your chosen theme and widget row height, and whether you answered the app's tips.
 - When your free trial started, and the latest time the app was used during it.
 - Whether you bought the unlock.
 - The Bluetooth addresses of your paired devices in the order they were last connected, to sort the list. No times are
